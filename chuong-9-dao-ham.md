@@ -7,9 +7,9 @@
 ## 🔹 Kỹ năng 01: Quy tắc đạo hàm & Hàm hợp (Bài 31 & 32)
 
 ### 1. Bảng đạo hàm hàm hợp bắt buộc thuộc ($u = u(x)$)
-- $(u^n)' = n u^{n-1} u'$; $\quad (\sqrt{u})' = \frac{u'}{2\sqrt{u}}$; $\quad (\frac{1}{u})' = -\frac{u'}{u^2}$.
-- $(\sin u)' = u'\cos u$; $\quad (\cos u)' = -u'\sin u$; $\quad (\tan u)' = \frac{u'}{\cos^2 u}$.
-- $(e^u)' = u'e^u$; $\quad (a^u)' = u' a^u \ln a$; $\quad (\ln u)' = \frac{u'}{u}$; $\quad (\log_a u)' = \frac{u'}{u \ln a}$.
+- $(u^n)' = n u^{n-1} u'$; $\quad (\sqrt{u})' = \dfrac{u'}{2\sqrt{u}}$; $\quad (\dfrac{1}{u})' = -\dfrac{u'}{u^2}$.
+- $(\sin u)' = u'\cos u$; $\quad (\cos u)' = -u'\sin u$; $\quad (\tan u)' = \dfrac{u'}{\cos^2 u}$.
+- $(e^u)' = u'e^u$; $\quad (a^u)' = u' a^u \ln a$; $\quad (\ln u)' = \dfrac{u'}{u}$; $\quad (\log_a u)' = \dfrac{u'}{u \ln a}$.
 
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Quên nhân thêm $u'$ ở đạo hàm hàm hợp:** Viết $(e^{2x})' = e^{2x}$ (thiếu nhân $2$) hoặc $(\cos 2x)' = -\sin 2x$ (thiếu nhân $2$).
@@ -22,8 +22,8 @@
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.1</summary>
 
-- Tính đạo hàm: $f'(x) = \frac{(x^2 + 1)'}{x^2 + 1} + (2x)'e^{2x} = \frac{2x}{x^2 + 1} + 2e^{2x}$.
-- Thay $x = 0$: $f'(0) = \frac{0}{1} + 2e^0 = 2$.
+- Tính đạo hàm: $f'(x) = \dfrac{(x^2 + 1)'}{x^2 + 1} + (2x)'e^{2x} = \dfrac{2x}{x^2 + 1} + 2e^{2x}$.
+- Thay $x = 0$: $f'(0) = \dfrac{0}{1} + 2e^0 = 2$.
 - **Đáp số:** `2` *(Bẫy: quên nhân $2$ ở $(e^{2x})'$ sẽ ra sai `1`).*
 
 </details>
@@ -52,8 +52,8 @@
 
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Thay nhầm $y'(x_0)$ vào $y_0$ hoặc viết $y = f'(x)(x - x_0) + y_0$** (quên thay số $x_0$ vào hệ số góc $f'(x_0)$!).
-2. **Lẫn lộn tiếp tuyến *tại điểm* $M(x_0; y_0)$ với tiếp tuyến *đi qua điểm* $A(x_A; y_A)$:** Nếu đi qua điểm $A$ chưa chắc thuộc đồ thị thì không được thay $x_A$ làm $x_0$.
-3. **Đảo ngược vận tốc và gia tốc:** Quên rằng gia tốc là **đạo hàm cấp hai** của quãng đường ($s''(t)$), còn vận tốc là đạo hàm cấp một ($s'(t)$).
+2. **Lẫn lộn tiếp tuyến *tại điểm* $M(x_0; y_0)$ với tiếp tuyến đi qua điểm $A(x_A; y_A)$:** Nếu đi qua điểm $A$ chưa chắc thuộc đồ thị thì không được thay $x_A$ làm $x_0$.
+3. **Đảo ngược vận tốc và gia tốc:** Quên rằng gia tốc là **đạo hàm cấp hai** của quãng đường ($s'(t)$), còn vận tốc là đạo hàm cấp một ($s'(t)$).
 
 ### 3. Bài tập tự luyện (Kỹ năng 02)
 **Bài 2.1 (Tiếp tuyến tại điểm):** Tiếp tuyến của đồ thị hàm số $y = x^3 - 3x + 2$ tại điểm có hoành độ $x_0 = 2$ có phương trình dạng $y = ax + b$. Tính tổng $a + b$.
