@@ -7,13 +7,13 @@
 ## 🔹 Kỹ năng 01: Phép tính Lũy thừa, Lôgarit & Lãi kép (Bài 18, 19, 20)
 
 ### 1. Công thức cốt lõi ($0 < a \ne 1,\; M, N > 0$)
-- $\log_a(MN) = \log_a M + \log_a N$; $\quad\log_a\left(\frac{M}{N}\right) = \log_a M - \log_a N$.
-- $\log_a(M^\alpha) = \alpha\log_a M$; $\quad\log_{a^\beta} M = \frac{1}{\beta}\log_a M$; $\quad\log_a b = \frac{\ln b}{\ln a}$.
+- $\log_a(MN) = \log_a M + \log_a N$; $\quad\log_a\left(\dfrac{M}{N}\right) = \log_a M - \log_a N$.
+- $\log_a(M^\alpha) = \alpha\log_a M$; $\quad\log_{a^\beta} M = \dfrac{1}{\beta}\log_a M$; $\quad\log_a b = \dfrac{\ln b}{\ln a}$.
 - **Lãi kép:** Gửi vốn $A_0$ với lãi suất $r$ mỗi kỳ thì sau $n$ kỳ nhận được $A_n = A_0(1 + r)^n$.
 
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Tách sai $\log_a(M + N) = \log_a M + \log_a N$:** Không có công thức tách tổng trong lôgarit!
-2. **Đưa số mũ từ cơ số ra ngoài quên nghịch đảo:** $\log_{a^2} b = \frac{1}{2}\log_a b$ (nhiều em viết thành $2\log_a b$).
+2. **Đưa số mũ từ cơ số ra ngoài quên nghịch đảo:** $\log_{a^2} b = \dfrac{1}{2}\log_a b$ (nhiều em viết thành $2\log_a b$).
 3. **Nhầm $r$ ở công thức lãi kép:** Lãi suất $6\%$/năm thì $r = 0{,}06$ (không phải $6$!), và phải đổi đơn vị kỳ hạn cho khớp.
 
 ### 3. Bài tập tự luyện (Kỹ năng 01)
@@ -51,7 +51,7 @@
 
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Quên đặt điều kiện $u(x) > 0$ trước khi gộp $\log_a u + \log_a v = \log_a(uv)$:** Dẫn tới nhận luôn nghiệm âm làm hàm lôgarit vô nghĩa!
-2. **Quên đổi chiều bất phương trình khi cơ số $0 < a < 1$** (ví dụ $0{,}5$; $\frac{1}{3}$; $\frac{2}{5}$).
+2. **Quên đổi chiều bất phương trình khi cơ số $0 < a < 1$** (ví dụ $0{,}5$; $\dfrac{1}{3}$; $\dfrac{2}{5}$).
 3. **Đặt $t = a^x$ quên điều kiện $t > 0$** (nên lấy cả nghiệm $t \le 0$).
 
 ### 3. Bài tập tự luyện (Kỹ năng 02)
