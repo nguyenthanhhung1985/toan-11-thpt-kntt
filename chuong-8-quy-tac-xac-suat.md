@@ -21,8 +21,8 @@
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.1</summary>
 
-- Gọi $A$: "HS giỏi Toán" ($P(A) = \frac{25}{40}$), $B$: "HS giỏi Tiếng Anh" ($P(B) = \frac{18}{40}$), $A \cap B$: "Giỏi cả hai" ($P(A \cap B) = \frac{10}{40}$).
-- $P(A \cup B) = \frac{25}{40} + \frac{18}{40} - \frac{10}{40} = \frac{33}{40} = 0{,}825$.
+- Gọi $A$: "HS giỏi Toán" ($P(A) = \dfrac{25}{40}$), $B$: "HS giỏi Tiếng Anh" ($P(B) = \dfrac{18}{40}$), $A \cap B$: "Giỏi cả hai" ($P(A \cap B) = \frac{10}{40}$).
+- $P(A \cup B) = \dfrac{25}{40} + \dfrac{18}{40} - \dfrac{10}{40} = \dfrac{33}{40} = 0{,}825$.
 - **Đáp số:** `0,825`
 
 </details>
